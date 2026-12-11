@@ -1,0 +1,3 @@
+# Exclude demonstration assets from release archives
+/screenshots export-ignore
+/specimens export-ignore
