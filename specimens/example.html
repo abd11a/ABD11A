@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ABD11A — Syntax Highlighting Test</title>
+    <!-- HTML comment: test attributes, tags, strings and entities. -->
+    <style>
+        :root {
+            --accent: #00a3dd;
+            --background: #1f2029;
+        }
+        body {
+            background: var(--background);
+            color: rgb(186, 191, 183);
+            font-family: monospace;
+            margin: 2rem;
+        }
+        #total, .highlight:hover {
+            color: var(--accent) !important;
+            border: 1px solid rgba(84, 84, 251, 0.67);
+        }
+        @media (min-width: 800px) {
+            .container { display: grid; gap: 12px; }
+        }
+    </style>
+</head>
+<body>
+    <main class="container" id="invoice">
+        <h1>Invoice &amp; payment summary</h1>
+        <p>Ordinary HTML text. Thiss sentance has missspellings.</p>
+        <button type="button" data-action="calculate">Calculate</button>
+        <output id="total">0.00</output>
+        <a href="https://example.com">Example link</a>
+    </main>
+
+    <script type="module">
+        // ====================================================================
+        // CONSTANTS AND DEFAULTS
+        // ====================================================================
+        const APP_NAME = "ABD11A";
+        const MAX_RETRIES = 3;
+        const TAX_RATE = 0.125;
+        const HEX_VALUE = 0xFF;
+        const PATTERN = /^[A-Z]+\d{2}$/i;
+        const ESCAPES = "Line one\nLine two\t\u00A9";
+        const FLAGS = [true, false, null, undefined];
+
+        /**
+         * Calculates a customer invoice.
+         * @param {number} quantity - Number of items.
+         * @returns {number} Total invoice value.
+         */
+        class Invoice extends Object {
+            static currency = "TTD";
+            #total = 0;
+
+            constructor(customer, quantity = 2) {
+                super();
+                this.customer = customer;
+                this.quantity = quantity;
+            }
+
+            calculateTotal(price, discount = 0) {
+                if (price <= 0 || this.quantity === 0) {
+                    throw new Error("Invalid invoice amount");
+                }
+                let subtotal = price * this.quantity;
+                subtotal -= discount;
+                this.#total = subtotal * (1 + TAX_RATE);
+                return this.#total;
+            }
+        }
+
+        // Function references, operators, parameters, nested blocks.
+        function summarize(invoice) {
+            const total = invoice.calculateTotal(19.95);
+            for (let i = 0; i < MAX_RETRIES; i++) {
+                if (i % 2 === 0) {
+                    console.log(`Attempt ${i}: ${total.toFixed(2)}`);
+                } else {
+                    continue;
+                }
+            }
+            return `${APP_NAME}: ${total}`;
+        }
+
+        const invoice = new Invoice("Customer", 5);
+        const message = summarize(invoice);
+        document.querySelector("#total").textContent = message;
+        // SEARCH_ME SEARCH_ME SEARCH_ME
+        // This is an intentionally invalid escape for visual testing:
+        // Uncomment only if you want to inspect error highlighting.
+        // const invalid = "\uZZZZ";
+    </script>
+</body>
+</html>
