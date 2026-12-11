@@ -1,6 +1,8 @@
 # ABD11A
 
-*Classic computing. Modern code.*
+<!-- *Classic computing. Modern code.* -->
+
+![](screenshots/splash.png)
 
 ABD11A is a retro-futuristic dark color scheme for Sublime Text, blending the nostalgia of classic computing interfaces with the flexibility of modern syntax highlighting.
 
