@@ -6,6 +6,26 @@ ABD11A is a retro-futuristic dark color scheme for Sublime Text, blending the no
 
 Electric greens, luminous blues, golden yellows, selective glow and understated punctuation create a distinctive and expressive development environment.
 
+## Screenshots
+
+### Python
+
+![ABD11A — Python](screenshots/ABD11A-PY.png)
+
+[View example source](specimens/example.py)
+
+### SQL
+
+![ABD11A — SQL](screenshots/ABD11A.SQL.png)
+
+[View example source](specimens/example.sql)
+
+### HTML, CSS and JavaScript
+
+![ABD11A — HTML, CSS and JavaScript](screenshots/ABD11A-HTML.png)
+
+[View example source](specimens/example.html)
+
 ## Features
 
 - Retro-inspired dark aesthetic
