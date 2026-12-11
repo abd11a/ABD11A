@@ -1,0 +1,249 @@
+// ============================================================================
+// ABD11A
+// A retro-futuristic dark color scheme for Sublime Text.
+//
+// Copyright (c) 2026 Abdullah H. Mohammed
+//
+// Documentation:
+// https://www.sublimetext.com/docs/color_schemes.html
+// https://www.sublimetext.com/docs/scope_naming.html
+// ============================================================================
+
+{
+    "name": "ABD11A",
+
+    // ========================================================================
+    // PALETTE - original active variable definitions
+    // ========================================================================
+    "variables": {
+        
+        "hiblu"                         : "#005BBF",
+        // "higre"                         : "#1CCE28",
+        "higre"                         : "#00ff00",
+        "hired"                         : "#F93A2B",
+
+        "briblu"                         : "#0033ff",
+        "brired"                         : "#FF0033",
+        "brigre"                         : "#00ff00",
+
+        "cbx_bla"                       : "#282821",
+        "cbx_bludeep"                   : "#07112A",
+        "cbx_blusuperdeep"              : "#1c2434",
+        "winam_superdeep"               : "#1f2029",
+        "winam_uberdeep"                : "#14151a",
+        "winam_deep"                    : "#2a2b38",
+        "ff_dark_ark_deep1"             : "#2F343F",
+        "cbx_brodeep"                   : "#140f03",
+        "cbx_purpdeep"                  : "#14213d",
+        "dark_jungle_green1"            : "#1a2421",
+        
+        "cbx_somm"                       :"#251615",
+
+        "arc_gray_deep1"                : "#272b34",
+        "arc_gray_deep2"                : "#1c1f25",
+        "arc_gray_deep3"                : "#111317",
+
+        "pascal_blu"                    : "#00009f",
+        "pascal_blu_deep"               : "#00005f",
+        "pascal_blu_superdeep"          : "#00002f",
+        "pascal_blu_uberdeep"           :  "#00001f",
+
+        "pascal_gre"                    : "#006f00",
+        "pascal_gre_superdeep"          : "#002f00",
+
+        "pascal_cya"                    : "#007f7f",
+        "pascal_cya_superdeep"          : "#002f2f",
+        
+        "comments_gray"                : "#444F51",        
+        "comments_green"               : "#445146",
+        "comments_red"                  : "#51444f",
+        "comments_yel"                  : "#4f5144",
+
+        "cbx_whi"                       : "#fafafa",
+        "cbx_whi2"                      : "#BABFB7",
+        "cbx_yel"                       : "#FEDD00",
+
+        "cbx_gre"                       : "#0f5d1e",
+        
+        "cbx_gra"                       : "#444F51",
+        "cbx_gradarkish"                : "#105d1e",
+        "cbx_tea"                       : "#00B59B",
+        "cbx_orange"                    : "#ff5416cc",
+        "cbx_teadeep"                   : "#00565B",
+        "cbx_bro"                       : "#2a2007",
+        "cbx_elec_blu"                  : "#00a3dd",
+        "cafenoir"                      : "#22190f",
+        "cbx_beige"                     : "#deddd1",
+        "cbx_beigedark"                 : "#bebca4",
+        "cbx_beigesuperdark"            : "#9e9b77",
+        "nort_briblu"                   : "#5454fb",
+        "nort_bricyn"                   : "#80ffff",
+        "dark_magenta"                  : "#c000c0ee",
+        "saturated_pink"                : "#FF1493aa",
+        "whi33"                         : "#ffffff33",
+        "yel33"                         : "#fce10b33",
+        "gre33"                         : "#1CCE2833",
+        "blu33"                         : "#00a3dd33",
+    },
+
+    // ========================================================================
+    // EDITOR GLOBALS
+    // ========================================================================
+    "globals": {
+        // Change the background reference here to try another palette color.
+
+        // EDITOR
+        "background"                  : "var(winam_superdeep)", //default        
+        // "background"                  : "var(winam_uberdeep)", 
+        
+
+        "foreground"                  : "var(cbx_whi2)",        
+        "invisibles"                  : "color(var(nort_briblu) alpha(0.57))",
+        "caret"                       : "color(var(nort_briblu) alpha(1.0))",
+        "line_highlight"              : "color(var(cbx_whi) alpha(0.03))",
+        "block_caret"                 : "var(nort_briblu)",
+        "block_caret_border"          : "var(nort_briblu)",
+        "block_caret_underline"       : "var(cbx_yel)",
+        "block_caret_corner_style"    : "round",
+        "block_caret_corner_radius"   : "0",
+
+        // ACCENTS
+        "misspelling"                 : "color(var(cbx_orange) alpha(0.37))",
+        "fold_marker"                 : "var(cbx_tea)",
+        "minimap_border"              : "var(cbx_gra)",
+        "accent"                      : "var(cbx_yel)",
+
+        // MINIHTML / PLUGIN CSS
+        "popup_css"                   : "",
+        "phantom_css"                 : "",
+        "sheet_css"                   : "",
+
+        // GUTTER AND DIFF
+        "gutter"                      : "var(winam_superdeep)",        
+
+        "gutter_foreground"           : "var(comments_gray)",
+        "gutter_foreground_highlight" : "var(cbx_elec_blu)",
+        "line_diff_width"             : "3",
+        "line_diff_added"             : "var(higre)",
+        "line_diff_modified"          : "var(cbx_yel)",
+        "line_diff_deleted"           : "var(hired)",
+
+        // SELECTION
+        "selection"                   : "color(var(nort_briblu) alpha(0.37))",
+        "selection_border"            : "color(var(nort_briblu) alpha(0.11))",
+        "selection_foreground"        : "var(cbx_whi)",
+        "selection_border_width"      : "2",
+        "selection_corner_style"      : "round",
+        "selection_corner_radius"     : "3",
+        "inactive_selection"          : "color(var(nort_briblu) alpha(0.28))",
+        "inactive_selection_border"   : "var(cbx_gra)",
+        "inactive_selection_foreground": "var(cbx_whi2)",
+
+        // SEARCH
+        "highlight"                   : "var(brired)",
+        "find_highlight"              : "var(briblu)",
+        "find_highlight_foreground"   : "var(cbx_whi)",
+        
+        "scroll_highlight"            : "var(cbx_yel)",
+        "scroll_selected_highlight"   : "var(hired)",
+
+        // RULERS AND GUIDES
+        "rulers"                      : "color(var(cbx_whi2) alpha(0.15))",
+        "guide"                       : "color(var(cbx_whi2) alpha(0.14))",
+        "active_guide"                : "color(var(cbx_tea) alpha(0.85))",
+        "stack_guide"                 : "color(var(cbx_tea) alpha(0.35))",
+
+        // MATCHING BRACKETS AND TAGS
+        // "brackets_options"            : "underline foreground",
+        "brackets_options"            : "bold glow foreground",
+        "brackets_foreground"         : "var(nort_briblu)",
+        "bracket_contents_options"    : "underline",
+        "bracket_contents_foreground" : "var(cbx_tea)",
+
+        "tags_options"                : "bold glow",
+        "tags_foreground"             : "var(cbx_elec_blu)",
+
+        // SCROLL SHADOW
+        "shadow"                      : "#0009",
+        "shadow_width"                : "19"
+    },
+
+    // ========================================================================
+    // SYNTAX SCOPE RULES
+    // ========================================================================
+    "rules": [
+        {"name": "Comment",                 "scope": "comment",                             "foreground": "var(comments_gray)",            "font_style": "italic"},
+        {"name": "CommentChar",             "scope": "punctuation.definition.comment",      "foreground": "var(comments_gray)",            "font_style": "italic"},
+        {"name": "Documentation comment",   "scope": "comment.block.documentation",         "foreground": "var(comments_gray)",            "font_style": "italic glow"},
+        
+        {"name": "Constant",                "scope": "constant",                            "foreground": "var(cbx_orange)",                "font_style": "italic"},
+        {"name": "ConstantNumeric",         "scope": "constant.numeric",                    "foreground": "var(saturated_pink)",              "font_style": ""},
+        {"name": "Language constant",       "scope": "constant.language",                   "foreground": "var(cbx_orange)",                "font_style": ""},
+        {"name": "Named constant",          "scope": "variable.other.constant",             "foreground": "var(cbx_orange)",                "font_style": ""},
+        
+        {"name": "py @",                    "scope": "variable.annotation",                 "foreground": "var(comments_gray)", "font_style": ""},
+
+        {"name": "Character escape",        "scope": "constant.character.escape",           "foreground": "var(nort_briblu)",              "font_style": "bold"},        
+        {"name": "Placeholder",             "scope": "constant.other.placeholder",          "foreground": "var(nort_briblu)",              "font_style": "bold"},
+
+        {"name": "Entity",                  "scope": "entity",                              "foreground": "var(cbx_whi)",                    "font_style": "bold italic"}, //color(var(cbx_elec_blu) alpha(0.99))
+        
+        {"name": "Function declaration",    "scope": "entity.name.function",                "foreground": "var(cbx_elec_blu)",              "font_style": "bold glow"},
+
+        {"name": "Class and type",          "scope": "entity.name.class, entity.name.type, entity.name.struct, entity.name.interface", 
+                                                                                            "foreground": "var(cbx_tea)",                     "font_style": "bold glow"},
+        {"name": "Inherited class",         "scope": "entity.other.inherited-class",        "foreground": "var(cbx_tea)",                     "font_style": "italic"},
+        
+
+        {"name": "Namespace",               "scope": "entity.name.namespace",               "foreground": "var(cbx_elec_blu)",              "font_style": ""},
+        {"name": "Section",                 "scope": "entity.name.section",                 "foreground": "var(cbx_elec_blu)",              "font_style": "bold"},
+        {"name": "Tag",                     "scope": "entity.name.tag",                     "foreground": "var(cbx_elec_blu)",              "font_style": "bold"},
+        {"name": "Attribute",               "scope": "entity.other.attribute-name",         "foreground": "var(cbx_tea)",                    "font_style": ""},
+
+        {"name": "Invalid",                 "scope": "invalid",                             "foreground": "var(cbx_whi)", "background": "var(hired)"},
+        {"name": "Deprecated",              "scope": "invalid.deprecated",                  "foreground": "var(cbx_whi)", "background": "var(cbx_gradarkish)", "font_style": "squiggly_underline"},
+
+        {"name": "Keyword",                 "scope": "keyword",                             "foreground": "var(higre)",                     "font_style": "glow"},
+        {"name": "Control keyword",         "scope": "keyword.control",                     "foreground": "var(higre)",                     "font_style": "glow"},
+        {"name": "Declaration keyword",     "scope": "keyword.declaration",                 "foreground": "var(higre)",                     "font_style": "glow"},
+        {"name": "KeywordImport",           "scope": "keyword.control.import",              "foreground": "var(cbx_whi)",                    "font_style": "glow"},
+        
+        {"name": "KeywordOp",               "scope": "keyword.operator",                    "foreground": "var(higre)",                     "font_style": ""},
+        {"name": "KeywordOpWord",           "scope": "keyword.operator.word",               "foreground": "var(higre)",                     "font_style": "italic"},
+        {"name": "KeywordAssignment",       "scope": "keyword.operator.assignment",         "foreground": "color(var(nort_briblu) alpha(0.97))",  "font_style": ""},
+        
+        {"name": "Punctuation",             "scope": "punctuation",                         "foreground": "var(cbx_gra)",                    "font_style": ""},
+        {"name": "PunctuationStr",          "scope": "punctuation.definition.string",       "foreground": "var(cbx_yel)",                    "font_style": "italic"},
+        {"name": "Storage",                 "scope": "storage",                             "foreground": "var(higre)",                     "font_style": "italic"},
+        {"name": "Storage type",            "scope": "storage.type",                        "foreground": "var(higre)",                     "font_style": "italic"},
+        {"name": "Storage modifier",        "scope": "storage.modifier",                    "foreground": "var(higre)",                     "font_style": "italic"},
+        {"name": "HTML",                    "scope": "text.html",                           "foreground": "var(cbx_yel)",                    "font_style": "glow"},
+        {"name": "Var",                     "scope": "variable",                            "foreground": "color(var(higre) alpha(0.5))",   "font_style": ""},
+        {"name": "VarPunc",                 "scope": "punctuation.definition.variable",     "foreground": "color(var(higre) alpha(0.5))",   "font_style": ""},
+
+        {"name": "Parameter",               "scope": "variable.parameter",                  "foreground": "color(var(cbx_elec_blu) alpha(0.67))",                  "font_style": "italic"},
+        {"name": "Language variable",       "scope": "variable.language",                   "foreground": "var(cbx_tea)",                    "font_style": "italic"},
+
+        {"name": "Function reference",      "scope": "variable.function",                   "foreground": "var(cbx_elec_blu)",              "font_style": ""},
+        
+        {"name": "Support",                 "scope": "support",                             "foreground": "var(cbx_tea)",                    "font_style": ""},        
+        {"name": "Built-in function",       "scope": "support.function",                    "foreground": "var(cbx_tea)",                    "font_style": "italic"},
+        {"name": "Built-in type",           "scope": "support.type, support.class",         "foreground": "var(higre)",                    "font_style": "italic"},
+        {"name": "String",                  "scope": "string",                              "foreground": "var(cbx_yel)",                    "font_style": "glow"},
+        {"name": "Regular expression",      "scope": "string.regexp",                       "foreground": "var(cbx_tea)",                    "font_style": ""},
+        
+        {"name": "Markup heading",          "scope": "markup.heading",                                                  "foreground": "var(cbx_whi)",                   "font_style": "bold glow"},
+        {"name": "Markup heading",          "scope": "markup.heading.1.markdown entity.name.section.markdown",          "foreground": "var(cbx_whi)",                   "font_style": "bold glow"},
+        {"name": "Markup heading",          "scope": "markup.heading.2.markdown entity.name.section.markdown",          "foreground": "var(cbx_whi)",                   "font_style": "bold "},
+
+        {"name": "Markup bold",             "scope": "markup.bold",                         "foreground": "var(cbx_yel)",                   "font_style": "bold "},
+        {"name": "Markup italic",           "scope": "markup.italic",                       "foreground": "var(cbx_yel)",                   "font_style": "italic"},
+        {"name": "Markup underline",        "scope": "markup.underline",                    "foreground": "var(cbx_elec_blu)",              "font_style": "underline"},
+        {"name": "Markup inline code",      "scope": "markup.raw",                          "foreground": "var(nort_briblu)",               "font_style": ""},
+        
+        {"name": "Diff inserted",           "scope": "markup.inserted",                     "foreground": "var(higre)",                     "font_style": "glow"},
+        {"name": "Diff deleted",            "scope": "markup.deleted",                      "foreground": "var(hired)",                     "font_style": ""},
+        {"name": "Diff changed",            "scope": "markup.changed",                      "foreground": "var(cbx_yel)",                    "font_style": ""},
+        
+]        
+}
